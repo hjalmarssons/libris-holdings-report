@@ -389,7 +389,7 @@
       "uri": "https://libris.kb.se/library/7Kka"
     }
   ],
-  "directory_checked_at": "2026-11-28T12:12:44+00:00",
+  "directory_checked_at": "2026-11-28T22:12:59+00:00",
   "cached_coordinates": false,
   "other_libraries": [
     {
@@ -3151,17 +3151,6 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Laf",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
-    {
-      "sigel": "Lago",
-      "name": "Riksarkivet",
-      "uri": "https://libris.kb.se/library/Lago",
-      "latitude": 57.6969873,
-      "longitude": 11.9767806,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Lago",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     {
@@ -6757,6 +6746,10 @@
       "name": "Klippans skolor"
     },
     {
+      "sigel": "7Ksk",
+      "name": "Kungälvs skolor"
+    },
+    {
       "sigel": "7Kv",
       "name": "Kunskapsförbundet Väst"
     },
@@ -7891,6 +7884,6 @@
   ],
   "participant_count": 926,
   "map_version": 2,
-  "participant_checked_at": "2026-11-21T21:02:01+00:00",
+  "participant_checked_at": "2026-11-28T22:13:04+00:00",
   "participant_cached": false
 }

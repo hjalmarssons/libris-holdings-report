@@ -3581,17 +3581,6 @@
       "note": "Active Libris participant; no registered holding for either edition in the two observations. A network dot represents one directory location."
     },
     {
-      "sigel": "Lago",
-      "name": "Riksarkivet",
-      "uri": "https://libris.kb.se/library/Lago",
-      "latitude": 57.6969873,
-      "longitude": 11.9767806,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Lago",
-      "note": "Active Libris participant; no registered holding for either edition in the two observations. A network dot represents one directory location."
-    },
-    {
       "sigel": "Laho",
       "name": "Laholms bibliotek",
       "uri": "https://libris.kb.se/library/Laho",
@@ -6942,6 +6931,10 @@
       "name": "Klippans skolor"
     },
     {
+      "sigel": "7Ksk",
+      "name": "Kungälvs skolor"
+    },
+    {
       "sigel": "7Kv",
       "name": "Kunskapsförbundet Väst"
     },
@@ -8088,7 +8081,7 @@
     "count": 33
   },
   "both_count": 11,
-  "participant_checked_at": "2026-11-21T21:02:01+00:00",
+  "participant_checked_at": "2026-11-28T22:13:04+00:00",
   "participant_cached": false,
   "directory_checked_at": "2026-10-20T23:56:24+00:00",
   "cached_coordinates": false
