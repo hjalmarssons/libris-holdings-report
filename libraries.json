@@ -3,8 +3,8 @@
   "isbn": "9789147158324",
   "libris_id": "c0qkzx1t9hs5ml77",
   "timezone": "Europe/Stockholm",
-  "date": "2026-11-29",
-  "checked_at": "2026-11-29T12:26:22+00:00",
+  "date": "2026-11-30",
+  "checked_at": "2026-11-30T14:16:47+00:00",
   "count": 33,
   "libraries": [
     {
@@ -175,7 +175,7 @@
   ],
   "changes": {
     "baseline": false,
-    "compared_to": "2026-11-28",
+    "compared_to": "2026-11-29",
     "added": [],
     "removed": []
   }
