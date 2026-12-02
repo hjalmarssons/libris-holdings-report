@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T06:02:06+00:00",
+  "checked_at": "2026-12-02T04:54:30+00:00",
   "libraries": {
     "Bo": {
       "latitude": 57.721064,
@@ -41,6 +41,13 @@
       "longitude": 15.4341032,
       "city": "Borlänge",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Borb",
+      "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
+    },
+    "Hall": {
+      "latitude": 59.6138744,
+      "longitude": 16.2309507,
+      "city": "Hallstahammar",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Hall",
       "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
     },
     "Hudb": {
@@ -97,6 +104,13 @@
       "longitude": 15.0860502,
       "city": "Vetlanda",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Vetb",
+      "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
+    },
+    "Okb": {
+      "latitude": 63.2885935,
+      "longitude": 18.7135745,
+      "city": "Örnsköldsvik",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Okb",
       "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
     },
     "Btj": {

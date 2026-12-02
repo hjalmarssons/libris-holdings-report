@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
-  "checked_at": "2026-12-01T06:02:04+00:00",
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T04:54:29+00:00",
   "title": "Välfärd och livsvillkor: Perspektiv på samtida samhällsbilder",
-  "count": 33,
+  "count": 35,
   "libraries": [
     {
       "sigel": "Afb",
@@ -110,6 +110,18 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Btj",
       "note": "Directory location for this sigel; networks and multi-site libraries may have other branches.",
       "first_seen": "2026-10-07",
+      "representative": false
+    },
+    {
+      "sigel": "Hall",
+      "name": "Hallstahammars bibliotek",
+      "uri": "https://libris.kb.se/library/Hall",
+      "latitude": 59.6138744,
+      "longitude": 16.2309507,
+      "city": "Hallstahammar",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Hall",
+      "note": "Directory location for this sigel; networks and multi-site libraries may have other branches.",
+      "first_seen": "2026-12-02",
       "representative": false
     },
     {
@@ -375,6 +387,18 @@
       "note": "Directory location for this sigel; networks and multi-site libraries may have other branches.",
       "first_seen": "2026-10-17",
       "representative": false
+    },
+    {
+      "sigel": "Okb",
+      "name": "Örnsköldsviks bibliotek Arkenbiblioteket",
+      "uri": "https://libris.kb.se/library/Okb",
+      "latitude": 63.2885935,
+      "longitude": 18.7135745,
+      "city": "Örnsköldsvik",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Okb",
+      "note": "Directory location for this sigel; networks and multi-site libraries may have other branches.",
+      "first_seen": "2026-12-02",
+      "representative": false
     }
   ],
   "unmapped": [
@@ -389,7 +413,7 @@
       "uri": "https://libris.kb.se/library/7Kka"
     }
   ],
-  "directory_checked_at": "2026-12-01T06:02:06+00:00",
+  "directory_checked_at": "2026-12-02T04:54:30+00:00",
   "cached_coordinates": false,
   "other_libraries": [
     {
@@ -1963,17 +1987,6 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Hald",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
-    {
-      "sigel": "Hall",
-      "name": "Hallstahammars bibliotek",
-      "uri": "https://libris.kb.se/library/Hall",
-      "latitude": 59.6138744,
-      "longitude": 16.2309507,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Hall",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     {
@@ -4383,17 +4396,6 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Oij",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
-    {
-      "sigel": "Okb",
-      "name": "Örnsköldsviks bibliotek Arkenbiblioteket",
-      "uri": "https://libris.kb.se/library/Okb",
-      "latitude": 63.2885935,
-      "longitude": 18.7135745,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Okb",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     {
