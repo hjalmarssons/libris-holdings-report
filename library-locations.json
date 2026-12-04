@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T09:20:53+00:00",
+  "checked_at": "2026-12-04T07:22:26+00:00",
   "libraries": {
     "Bo": {
       "latitude": 57.721064,
@@ -244,6 +244,13 @@
       "longitude": null,
       "city": "Växjö",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=7Vax",
+      "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
+    },
+    "7Vkb": {
+      "latitude": null,
+      "longitude": null,
+      "city": "Västervik",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=7Vkb",
       "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
     }
   }

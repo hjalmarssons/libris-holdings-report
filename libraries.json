@@ -3,9 +3,9 @@
   "isbn": "9789147158324",
   "libris_id": "c0qkzx1t9hs5ml77",
   "timezone": "Europe/Stockholm",
-  "date": "2026-12-03",
-  "checked_at": "2026-12-03T09:20:52+00:00",
-  "count": 35,
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T07:22:24+00:00",
+  "count": 36,
   "libraries": [
     {
       "sigel": "Afb",
@@ -158,6 +158,11 @@
       "uri": "https://libris.kb.se/library/Vetb"
     },
     {
+      "sigel": "7Vkb",
+      "name": "Västerviks skolbibliotek",
+      "uri": "https://libris.kb.se/library/7Vkb"
+    },
+    {
       "sigel": "7Vax",
       "name": "Växjö skolbibliotek",
       "uri": "https://libris.kb.se/library/7Vax"
@@ -185,8 +190,10 @@
   ],
   "changes": {
     "baseline": false,
-    "compared_to": "2026-12-02",
-    "added": [],
+    "compared_to": "2026-12-03",
+    "added": [
+      "7Vkb"
+    ],
     "removed": []
   }
 }

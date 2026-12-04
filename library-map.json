@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
-  "checked_at": "2026-12-03T09:20:52+00:00",
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T07:22:24+00:00",
   "title": "Välfärd och livsvillkor: Perspektiv på samtida samhällsbilder",
-  "count": 35,
+  "count": 36,
   "libraries": [
     {
       "sigel": "Afb",
@@ -411,9 +411,14 @@
       "sigel": "7Kka",
       "name": "Karlskronas skolor",
       "uri": "https://libris.kb.se/library/7Kka"
+    },
+    {
+      "sigel": "7Vkb",
+      "name": "Västerviks skolbibliotek",
+      "uri": "https://libris.kb.se/library/7Vkb"
     }
   ],
-  "directory_checked_at": "2026-12-03T09:20:53+00:00",
+  "directory_checked_at": "2026-12-04T07:22:26+00:00",
   "cached_coordinates": false,
   "other_libraries": [
     {
@@ -6998,10 +7003,6 @@
     {
       "sigel": "7Vim",
       "name": "Vimmerbys skolor"
-    },
-    {
-      "sigel": "7Vkb",
-      "name": "Västerviks skolbibliotek"
     },
     {
       "sigel": "7Vsb",
