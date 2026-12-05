@@ -7529,6 +7529,10 @@
       "name": "Kommunarkivet i Östersund"
     },
     {
+      "sigel": "KkhE",
+      "name": "Kungl. Konsthögskolans bibliotek elektroniskt material"
+    },
+    {
       "sigel": "KMV",
       "name": "Bibliografi över svensk kulturmiljövård"
     },
@@ -8069,7 +8073,7 @@
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     }
   ],
-  "participant_count": 926,
+  "participant_count": 927,
   "map_version": 2,
   "combined": true,
   "earlier": {
@@ -8087,7 +8091,7 @@
     "count": 36
   },
   "both_count": 12,
-  "participant_checked_at": "2026-11-28T22:13:04+00:00",
+  "participant_checked_at": "2026-12-05T22:27:08+00:00",
   "participant_cached": false,
   "directory_checked_at": "2026-10-20T23:56:24+00:00",
   "cached_coordinates": false

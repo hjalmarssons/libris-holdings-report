@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T22:13:04+00:00",
+  "checked_at": "2026-12-05T22:27:08+00:00",
   "libraries": {
     "Afb": {
       "sigel": "Afb",
@@ -5545,17 +5545,6 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=N",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
-    "NB": {
-      "sigel": "NB",
-      "name": "Nationalbibliografin",
-      "uri": "https://libris.kb.se/library/NB",
-      "latitude": 0.0,
-      "longitude": 0.0,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=NB",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
     "Kama": {
       "sigel": "Kama",
       "name": "Statens maritima och transporthistoriska museer",
@@ -6601,6 +6590,17 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Jla",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
+    "KkhE": {
+      "sigel": "KkhE",
+      "name": "Kungl. Konsthögskolans bibliotek elektroniskt material",
+      "uri": "https://libris.kb.se/library/KkhE",
+      "latitude": null,
+      "longitude": null,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=KkhE",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
     "Sfg1": {
       "sigel": "Sfg1",
       "name": "Sahlgrenska us/Östra sjukhuset",
@@ -7294,17 +7294,6 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sund",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
-    "Sunn": {
-      "sigel": "Sunn",
-      "name": "Sunne bibliotek",
-      "uri": "https://libris.kb.se/library/Sunn",
-      "latitude": 59.837379,
-      "longitude": 13.144399,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sunn",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
     "Safb": {
       "sigel": "Safb",
       "name": "Säffle bibliotek",
@@ -7490,6 +7479,17 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sofi",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    "NB": {
+      "sigel": "NB",
+      "name": "Nationalbibliografin",
+      "uri": "https://libris.kb.se/library/NB",
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=NB",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     "Nopl": {
@@ -8865,6 +8865,17 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Vaxm",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    "Sunn": {
+      "sigel": "Sunn",
+      "name": "Sunne bibliotek",
+      "uri": "https://libris.kb.se/library/Sunn",
+      "latitude": 59.837379,
+      "longitude": 13.144399,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sunn",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     "Sved": {
