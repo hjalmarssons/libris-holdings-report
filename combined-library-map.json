@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
-  "checked_at": "2026-12-10T08:30:55+00:00",
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11T04:38:44+00:00",
   "title": "Combined book holdings",
-  "count": 74,
+  "count": 75,
   "libraries": [
     {
       "sigel": "Afb",
@@ -1006,6 +1006,13 @@
       "uri": "https://libris.kb.se/library/7Lkp",
       "holds_earlier": true,
       "holds_current": false
+    },
+    {
+      "sigel": "7Nac",
+      "name": "Nacka gymnasium",
+      "uri": "https://libris.kb.se/library/7Nac",
+      "holds_earlier": false,
+      "holds_current": true
     },
     {
       "sigel": "7Vkb",
@@ -7017,10 +7024,6 @@
       "name": "Munkedals skolor"
     },
     {
-      "sigel": "7Nac",
-      "name": "Nacka gymnasium"
-    },
-    {
       "sigel": "7Nbb",
       "name": "Naturbruksförvaltningen"
     },
@@ -8086,9 +8089,9 @@
   "current": {
     "title": "Välfärd och livsvillkor: Perspektiv på samtida samhällsbilder",
     "libris_id": "c0qkzx1t9hs5ml77",
-    "date": "2026-12-10",
-    "checked_at": "2026-12-10T08:30:55+00:00",
-    "count": 36
+    "date": "2026-12-11",
+    "checked_at": "2026-12-11T04:38:44+00:00",
+    "count": 37
   },
   "both_count": 12,
   "participant_checked_at": "2026-12-05T22:27:08+00:00",

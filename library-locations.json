@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T08:30:57+00:00",
+  "checked_at": "2026-12-11T04:38:46+00:00",
   "libraries": {
     "Bo": {
       "latitude": 57.721064,
@@ -223,6 +223,13 @@
       "longitude": null,
       "city": "Uppsala",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=7Up",
+      "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
+    },
+    "7Nac": {
+      "latitude": null,
+      "longitude": null,
+      "city": "Nacka",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=7Nac",
       "note": "Directory location for this sigel; networks and multi-site libraries may have other branches."
     },
     "7Hgy": {

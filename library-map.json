@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
-  "checked_at": "2026-12-10T08:30:55+00:00",
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11T04:38:44+00:00",
   "title": "Välfärd och livsvillkor: Perspektiv på samtida samhällsbilder",
-  "count": 36,
+  "count": 37,
   "libraries": [
     {
       "sigel": "Afb",
@@ -413,12 +413,17 @@
       "uri": "https://libris.kb.se/library/7Kka"
     },
     {
+      "sigel": "7Nac",
+      "name": "Nacka gymnasium",
+      "uri": "https://libris.kb.se/library/7Nac"
+    },
+    {
       "sigel": "7Vkb",
       "name": "Västerviks skolbibliotek",
       "uri": "https://libris.kb.se/library/7Vkb"
     }
   ],
-  "directory_checked_at": "2026-12-10T08:30:57+00:00",
+  "directory_checked_at": "2026-12-11T04:38:46+00:00",
   "cached_coordinates": false,
   "other_libraries": [
     {
@@ -6831,10 +6836,6 @@
     {
       "sigel": "7Msk",
       "name": "Munkedals skolor"
-    },
-    {
-      "sigel": "7Nac",
-      "name": "Nacka gymnasium"
     },
     {
       "sigel": "7Nbb",

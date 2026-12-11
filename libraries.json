@@ -3,9 +3,9 @@
   "isbn": "9789147158324",
   "libris_id": "c0qkzx1t9hs5ml77",
   "timezone": "Europe/Stockholm",
-  "date": "2026-12-10",
-  "checked_at": "2026-12-10T08:30:55+00:00",
-  "count": 36,
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11T04:38:44+00:00",
+  "count": 37,
   "libraries": [
     {
       "sigel": "Afb",
@@ -113,6 +113,11 @@
       "uri": "https://libris.kb.se/library/Moln"
     },
     {
+      "sigel": "7Nac",
+      "name": "Nacka gymnasium",
+      "uri": "https://libris.kb.se/library/7Nac"
+    },
+    {
       "sigel": "Nyks",
       "name": "Nyköpings stadsbibliotek",
       "uri": "https://libris.kb.se/library/Nyks"
@@ -190,8 +195,10 @@
   ],
   "changes": {
     "baseline": false,
-    "compared_to": "2026-12-09",
-    "added": [],
+    "compared_to": "2026-12-10",
+    "added": [
+      "7Nac"
+    ],
     "removed": []
   }
 }
