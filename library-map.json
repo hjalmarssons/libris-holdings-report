@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "checked_at": "2026-12-12T00:45:16+00:00",
+  "date": "2026-12-13",
+  "checked_at": "2026-12-13T08:06:39+00:00",
   "title": "Välfärd och livsvillkor: Perspektiv på samtida samhällsbilder",
   "count": 37,
   "libraries": [
@@ -423,7 +423,7 @@
       "uri": "https://libris.kb.se/library/7Vkb"
     }
   ],
-  "directory_checked_at": "2026-12-12T18:49:55+00:00",
+  "directory_checked_at": "2026-12-13T08:06:40+00:00",
   "cached_coordinates": false,
   "other_libraries": [
     {
@@ -5003,6 +5003,17 @@
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     {
+      "sigel": "Sgi",
+      "name": "Statens geotekniska institut",
+      "uri": "https://libris.kb.se/library/Sgi",
+      "latitude": 58.3957053,
+      "longitude": 15.5730003,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sgi",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    {
       "sigel": "Sgm",
       "name": "Strindbergsmuseet",
       "uri": "https://libris.kb.se/library/Sgm",
@@ -6806,6 +6817,10 @@
       "name": "Linköpings skolor"
     },
     {
+      "sigel": "7Lks",
+      "name": "Lunds kommuns skolor"
+    },
+    {
       "sigel": "7Lsb",
       "name": "Landskronas skolor"
     },
@@ -7890,8 +7905,8 @@
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     }
   ],
-  "participant_count": 927,
+  "participant_count": 929,
   "map_version": 2,
-  "participant_checked_at": "2026-12-05T22:27:08+00:00",
+  "participant_checked_at": "2026-12-13T08:06:47+00:00",
   "participant_cached": false
 }

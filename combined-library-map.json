@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "checked_at": "2026-12-12T00:45:16+00:00",
+  "date": "2026-12-13",
+  "checked_at": "2026-12-13T08:06:39+00:00",
   "title": "Combined book holdings",
   "count": 75,
   "libraries": [
@@ -5281,6 +5281,17 @@
       "note": "Active Libris participant; no registered holding for either edition in the two observations. A network dot represents one directory location."
     },
     {
+      "sigel": "Sgi",
+      "name": "Statens geotekniska institut",
+      "uri": "https://libris.kb.se/library/Sgi",
+      "latitude": 58.3957053,
+      "longitude": 15.5730003,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sgi",
+      "note": "Active Libris participant; no registered holding for either edition in the two observations. A network dot represents one directory location."
+    },
+    {
       "sigel": "Sgm",
       "name": "Strindbergsmuseet",
       "uri": "https://libris.kb.se/library/Sgm",
@@ -6992,6 +7003,10 @@
       "name": "Ljusnarsbergs kommuns skolor"
     },
     {
+      "sigel": "7Lks",
+      "name": "Lunds kommuns skolor"
+    },
+    {
       "sigel": "7Lsb",
       "name": "Landskronas skolor"
     },
@@ -8076,7 +8091,7 @@
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     }
   ],
-  "participant_count": 927,
+  "participant_count": 929,
   "map_version": 2,
   "combined": true,
   "earlier": {
@@ -8089,12 +8104,12 @@
   "current": {
     "title": "Välfärd och livsvillkor: Perspektiv på samtida samhällsbilder",
     "libris_id": "c0qkzx1t9hs5ml77",
-    "date": "2026-12-12",
-    "checked_at": "2026-12-12T00:45:16+00:00",
+    "date": "2026-12-13",
+    "checked_at": "2026-12-13T08:06:39+00:00",
     "count": 37
   },
   "both_count": 12,
-  "participant_checked_at": "2026-12-05T22:27:08+00:00",
+  "participant_checked_at": "2026-12-13T08:06:47+00:00",
   "participant_cached": false,
   "directory_checked_at": "2026-10-20T23:56:24+00:00",
   "cached_coordinates": false

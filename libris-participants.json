@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T22:27:08+00:00",
+  "checked_at": "2026-12-13T08:06:47+00:00",
   "libraries": {
     "Afb": {
       "sigel": "Afb",
@@ -461,17 +461,6 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=7Alv",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
-    "Blm": {
-      "sigel": "Blm",
-      "name": "Blekinge museum",
-      "uri": "https://libris.kb.se/library/Blm",
-      "latitude": 56.162327,
-      "longitude": 15.5823,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Blm",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     "BIRB": {
@@ -2201,6 +2190,17 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=7Ksk",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
+    "7Lks": {
+      "sigel": "7Lks",
+      "name": "Lunds kommuns skolor",
+      "uri": "https://libris.kb.se/library/7Lks",
+      "latitude": null,
+      "longitude": null,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=7Lks",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
     "Bo": {
       "sigel": "Bo",
       "name": "Borås stadsbibliotek",
@@ -3411,17 +3411,6 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=J",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
-    "Ja": {
-      "sigel": "Ja",
-      "name": "Sveriges lantbruksuniversitets bibliotek",
-      "uri": "https://libris.kb.se/library/Ja",
-      "latitude": 55.657086,
-      "longitude": 13.083401,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Ja",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
     "Enll": {
       "sigel": "Enll",
       "name": "Chalmers tekniska högskola AB",
@@ -3607,6 +3596,17 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=BOTH",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    "Blm": {
+      "sigel": "Blm",
+      "name": "Blekinge museum",
+      "uri": "https://libris.kb.se/library/Blm",
+      "latitude": 56.162327,
+      "longitude": 15.5823,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Blm",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     "Bvn": {
@@ -5160,17 +5160,6 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Morb",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
-    "Nass": {
-      "sigel": "Nass",
-      "name": "Nässjö stadsbibliotek",
-      "uri": "https://libris.kb.se/library/Nass",
-      "latitude": 57.6539726,
-      "longitude": 14.6993553,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Nass",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
     "Jud": {
       "sigel": "Jud",
       "name": "Judiska biblioteket",
@@ -5202,6 +5191,17 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Kub",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    "Ja": {
+      "sigel": "Ja",
+      "name": "Sveriges lantbruksuniversitets bibliotek",
+      "uri": "https://libris.kb.se/library/Ja",
+      "latitude": 55.657086,
+      "longitude": 13.083401,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Ja",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     "Jkc": {
@@ -6832,6 +6832,17 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Nyks",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
+    "Nass": {
+      "sigel": "Nass",
+      "name": "Nässjö stadsbibliotek",
+      "uri": "https://libris.kb.se/library/Nass",
+      "latitude": 57.6539726,
+      "longitude": 14.6993553,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Nass",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
     "Nodi": {
       "sigel": "Nodi",
       "name": "Ale bibliotek",
@@ -7272,28 +7283,6 @@
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Stcb",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
-    "Sufb": {
-      "sigel": "Sufb",
-      "name": "Surahammars folkbibliotek",
-      "uri": "https://libris.kb.se/library/Sufb",
-      "latitude": 59.7073486,
-      "longitude": 16.2223518,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sufb",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
-    "Sund": {
-      "sigel": "Sund",
-      "name": "Bibliotek Sundbyberg",
-      "uri": "https://libris.kb.se/library/Sund",
-      "latitude": 59.3623788,
-      "longitude": 17.9652538,
-      "city": "",
-      "country_code": "se",
-      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sund",
-      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
-    },
     "Safb": {
       "sigel": "Safb",
       "name": "Säffle bibliotek",
@@ -7600,6 +7589,17 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sbi",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    "Sgi": {
+      "sigel": "Sgi",
+      "name": "Statens geotekniska institut",
+      "uri": "https://libris.kb.se/library/Sgi",
+      "latitude": 58.3957053,
+      "longitude": 15.5730003,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sgi",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     "Sha": {
@@ -8865,6 +8865,28 @@
       "city": "",
       "country_code": "se",
       "source": "https://bibdb.libris.kb.se/api/lib?sigel=Vaxm",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    "Sufb": {
+      "sigel": "Sufb",
+      "name": "Surahammars folkbibliotek",
+      "uri": "https://libris.kb.se/library/Sufb",
+      "latitude": 59.7073486,
+      "longitude": 16.2223518,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sufb",
+      "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
+    },
+    "Sund": {
+      "sigel": "Sund",
+      "name": "Bibliotek Sundbyberg",
+      "uri": "https://libris.kb.se/library/Sund",
+      "latitude": 59.3623788,
+      "longitude": 17.9652538,
+      "city": "",
+      "country_code": "se",
+      "source": "https://bibdb.libris.kb.se/api/lib?sigel=Sund",
       "note": "Active Libris participant; no registered holding for this edition in the latest observation. A network dot represents one directory location."
     },
     "Sunn": {
