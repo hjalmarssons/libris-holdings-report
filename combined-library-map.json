@@ -8149,5 +8149,5 @@
   "participant_checked_at": "2026-12-20T09:41:59+00:00",
   "participant_cached": false,
   "directory_checked_at": "2026-10-20T23:56:24+00:00",
-  "cached_coordinates": false
+  "cached_coordinates": true
 }

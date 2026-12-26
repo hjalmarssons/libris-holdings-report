@@ -424,7 +424,7 @@
     }
   ],
   "directory_checked_at": "2026-12-25T23:31:06+00:00",
-  "cached_coordinates": false,
+  "cached_coordinates": true,
   "other_libraries": [
     {
       "sigel": "7Alv",
